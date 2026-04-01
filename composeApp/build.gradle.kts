@@ -7,7 +7,8 @@ plugins {
     alias(libs.plugins.composeMultiplatform)
     alias(libs.plugins.composeCompiler)
     alias(libs.plugins.kotlinSerialization)
-
+//    alias(libs.plugins.ksp)
+//    alias(libs.plugins.androidx.room)
 }
 
 kotlin {
@@ -34,6 +35,8 @@ kotlin {
             implementation(libs.koin.android)
             implementation(libs.koin.androidx.compose)
             implementation(libs.ktor.client.okhttp)
+            //implementation(libs.androidx.room.sqlite.wrapper)
+
         }
         commonMain.dependencies {
             implementation(libs.compose.runtime)
@@ -61,6 +64,10 @@ kotlin {
 
             implementation(libs.coil.compose)
             implementation(libs.coil.network)
+
+            //BD
+            implementation(libs.androidx.room.runtime)
+            implementation(libs.androidx.sqlite.bundled)
         }
         iosMain.dependencies {
             implementation(libs.ktor.client.darwin)
@@ -100,5 +107,12 @@ android {
 
 dependencies {
     debugImplementation(libs.compose.uiTooling)
+//    add("kspAndroid", libs.androidx.room.compiler)
+//    add("kspIosSimulatorArm64", libs.androidx.room.compiler)
+//    add("kspIosX64", libs.androidx.room.compiler)
+//    add("kspIosArm64", libs.androidx.room.compiler)
 }
 
+//room {
+//    schemaDirectory("$projectDir/schemas")
+//}
