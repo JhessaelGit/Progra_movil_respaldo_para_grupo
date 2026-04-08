@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690897368122",
+    "project_id": "movilparkingpruebita",
+    "storage_bucket": "movilparkingpruebita.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690897368122:android:a2466d592e7b9882bdb103",
+        "android_client_info": {
+          "package_name": "com.ucb.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7bbtghKcMVQhgEm5RjQnOKJHpe5ZU3wo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

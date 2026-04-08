@@ -1,6 +1,7 @@
 package com.ucb.app.di
 
 import com.ucb.app.counter.presentation.viewmodel.CounterViewModel
+import com.ucb.app.cripto.presentation.viewmodel.CriptoViewModel
 import com.ucb.app.github.presentation.viewmodel.GithubViewModel
 import com.ucb.app.increment.presentation.viewmodel.IncrementViewModel
 import com.ucb.app.movie.presentation.viewmodel.MovieViewModel
@@ -20,4 +21,5 @@ val presentationModule = module {
     viewModelOf(::GithubViewModel)
     viewModelOf(::SigninViewModel)
     viewModelOf(::MovieViewModel)
+    viewModelOf(::CriptoViewModel)
 }

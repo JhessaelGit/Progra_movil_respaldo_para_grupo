@@ -13,6 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.ucb.app.counter.presentation.screen.CounterScreen
 import com.ucb.app.counter.presentation.viewmodel.CounterViewModel
+import com.ucb.app.cripto.presentation.screen.CriptoScreen
 import com.ucb.app.detail.presentation.screen.DetailScreen
 import com.ucb.app.github.presentation.screen.GithubScreen
 import com.ucb.app.increment.presentation.screen.IncrementScreen
@@ -26,16 +27,17 @@ import com.ucb.app.signin.presentation.screen.SigninScreen
 @Composable
 @Preview
 fun App() {
-    val snackbarHostState = remember { SnackbarHostState() }
-    MaterialTheme(
-        //colorScheme = darkColorScheme()
-    ) {
-        Scaffold(
-            contentWindowInsets = WindowInsets.safeDrawing,
-            snackbarHost = { SnackbarHost(snackbarHostState) }
-        ) { paddingVaues ->
-            AppNavHost()
-        }
-
-    }
+//    val snackbarHostState = remember { SnackbarHostState() }
+//    MaterialTheme(
+//        //colorScheme = darkColorScheme()
+//    ) {
+//        Scaffold(
+//            contentWindowInsets = WindowInsets.safeDrawing,
+//            snackbarHost = { SnackbarHost(snackbarHostState) }
+//        ) { paddingVaues ->
+//            AppNavHost()
+//        }
+//
+//    }
+    CriptoScreen()
 }

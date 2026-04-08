@@ -4,6 +4,7 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.ucb.app.cripto.presentation.screen.CriptoScreen
 import com.ucb.app.github.presentation.screen.GithubScreen
 import com.ucb.app.movie.presentation.screen.MovieScreen
 
@@ -30,6 +31,10 @@ fun AppNavHost() {
 
         composable<NavRoute.Movies> {
             MovieScreen()
+        }
+
+        composable<NavRoute.Cripto> {
+            CriptoScreen()
         }
     }
 }

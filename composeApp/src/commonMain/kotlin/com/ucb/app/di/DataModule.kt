@@ -6,6 +6,17 @@ import com.ucb.app.github.data.service.GitHubApiService
 import com.ucb.app.github.domain.repository.GithubRepository
 import com.ucb.app.movie.data.datasource.MovieRemoteDatasource
 import com.ucb.app.movie.data.repository.MovieRepositoryImpl
+import com.ucb.app.cripto.data.datasource.CryptoRemoteDatasource
+import com.ucb.app.cripto.data.datasource.FirebaseManager
+import com.ucb.app.cripto.data.repository.CryptoRepositoryImpl
+import com.ucb.app.cripto.data.service.CryptoService
+import com.ucb.app.cripto.domain.repository.CryptoRepository
+//import com.ucb.app.github.data.datasource.GithubRemoteDataSource
+//import com.ucb.app.github.data.repository.GithubRepositoryImpl
+//import com.ucb.app.github.data.service.GitHubApiService
+//import com.ucb.app.github.domain.repository.GithubRepository
+//import com.ucb.app.movie.data.datasource.MovieRemoteDatasource
+//import com.ucb.app.movie.data.repository.MovieRepositoryImpl
 import com.ucb.app.movie.data.service.MovieService
 import com.ucb.app.movie.domain.repository.MovieRepository
 import org.koin.core.module.dsl.singleOf
@@ -17,5 +28,8 @@ val dataModule = module {
     singleOf(::GithubRepositoryImpl).bind<GithubRepository>()
     singleOf(::MovieRepositoryImpl).bind<MovieRepository>()
     singleOf(::MovieService).bind<MovieRemoteDatasource>()
+    singleOf(::CryptoService).bind<CryptoRemoteDatasource>()
+    singleOf(::FirebaseManager)
+    singleOf(::CryptoRepositoryImpl).bind<CryptoRepository>()
 
 }
