@@ -50,6 +50,11 @@ kotlin {
             implementation(libs.kotlinx.coroutines.play.services)
             //implementation(libs.androidx.room.sqlite.wrapper)
 
+            //implementation(platform(libs.firebase.bom))
+            implementation(libs.firebase.config)
+            implementation(libs.firebase.database)
+            implementation(libs.kotlinx.coroutines.play.services)
+
         }
         commonMain.dependencies {
             implementation(libs.compose.runtime)
